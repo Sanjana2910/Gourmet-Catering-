@@ -75,7 +75,7 @@ export default function MenuSection() {
       </div>
 
 
-            <hr className="my-8 border-gray-300" />
+            <hr className="my-8 border-gray-200" />
         
             
 
